@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src='Trial.js'> </script>
+    <style>
+        *{
+            background: linear-gradient(60deg,#ff357a, #fff172);
+            background-repeat: no-repeat;
+            padding: 0; 
+            margin: 0;
+            overflow: hidden;
+        }
+
+        body {
+            padding: 16px 16px 20px 16px;
+            width:  333px;
+            height: 618px;
+            align-content: center;
+            justify-content: center;
+            margin:  35%;
+            margin-top: auto; 
+            margin-bottom: auto;
+            background: black;
+            border-radius: 50px;
+            border: 2px;
+            border: silver;
+            position: relative;
+        }
+
+        fieldset{
+            margin-top: 50px;
+            height: 491px;
+            background: black;
+            border-radius: 4px;
+             
+        }
+
+        #iphone{
+            width: 60px;
+            height: 60px;
+            margin-top: 6%;
+            margin-left: 43%;
+            margin-bottom: 45%;
+            align-content: center;
+            border-radius: 30px; 
+            border-color: silver;
+            background: black;
+            justify-items: center;
+            color: silver;
+            font-size: 0.5cm;
+        }
+
+        form{
+            width: 330px;
+            height: 491px;
+			background: black;
+
+        }
+
+        #display {
+			display: block;
+			margin-top: 11px ;
+			height: 100px;
+			width: 266.7px;
+			padding: 0 30px;
+			border-radius: 8px;
+			background: black;
+			font-size: 50px;
+			color: white;
+			text-align: right;
+			font-weight: 450;
+            border-top: none;
+            border-bottom: none;  border-right: none;
+            
+        }
+        .button {
+			display: inline-block;
+			align-items: center;
+			margin: 4px; margin-top: 14px;
+			width: 71px;
+			height: 71px;
+			font-size: 20px;
+			font-weight: bold;
+			border-radius: 35.5px;
+			justify-content: space-between;
+            border: none;
+            
+
+		}
+        .mathButtons {
+			margin: 3px 3px 8px 3px;
+			color: #FFF;
+            background: orangered;
+        }
+        .digits {
+            background: rgb(27, 27, 27);
+            color: white;
+        }
+        
+        #clearButton{
+            background: white;
+        }
+    </style> 
+</head>
+<body>
+    <fieldset>
+        <form name="calculator">
+            <input id="display" type="text" name="display" readonly>
+
+            <input class="button digits" type="button" value="9" onclick="calculator.display.value += '7'">
+            <input class="button digits" type="button" value="8" onclick="calculator.display.value += '8'">
+            <input class="button digits" type="button" value="7" onclick="calculator.display.value += '9'">
+            <input class="button mathButtons" type="button" value="+" onclick="calculator.display.value += ' + '">
+            <br>
+            <input class="button digits" type="button" value="4" onclick="calculator.display.value += '4'">
+            <input class="button digits" type="button" value="5" onclick="calculator.display.value += '5'">
+            <input class="button digits" type="button" value="6" onclick="calculator.display.value += '6'">
+            <input class="button mathButtons" type="button" value="-" onclick="calculator.display.value += ' - '">
+            <br>
+            <input class="button digits" type="button" value="1" onclick="calculator.display.value += '1'">
+            <input class="button digits" type="button" value="2" onclick="calculator.display.value += '2'">
+            <input class="button digits" type="button" value="3" onclick="calculator.display.value += '3'">
+            <input class="button mathButtons" type="button" value="x" onclick="calculator.display.value += ' * '">
+            <br>
+            <input id="clearButton" class="button" type="button" value="C" onclick="calculator.display.value = ''">
+            <input class="button digits" type="button" value="0" onclick="calculator.display.value += '0'">
+            <input class="button mathButtons" type="button" value="="
+                onclick="calculator.display.value = eval(calculator.display.value)">
+            <input class="button mathButtons" type="button" value="/" onclick="calculator.display.value += ' / '">
+        </form>
+    </fieldset>
+    <button id="iphone"> [_]</button>
+   
+</body>
+</html>
+    
